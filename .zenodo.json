@@ -1,16 +1,16 @@
 {
-  "title": "Lipid Load, Low Capsaicinoid Concentration, and Red-Broth Expectancy Disconfirmation: A Multidisciplinary Quantitative Analysis of Spicy Instant Noodle Preference and Perceived Oiliness in Korean Mild Ramyeon (KO/EN)",
+  "title": "Lipid Load, Low Capsaicinoid Concentration, and Red-Broth Expectancy Disconfirmation: A Multidisciplinary Quantitative Analysis of Spicy Instant Noodle Preference and Perceived Oiliness in Korean Mild Ramyeon",
   "upload_type": "publication",
   "publication_type": "workingpaper",
-  "description": "A reproducible multidisciplinary quantitative study (Korean and English full manuscripts, essays, Python analysis scripts, figures, and anonymized YouTube Data API v3 comment datasets) examining why two packs of low-capsaicin red-broth fried instant noodles (Ottogi Jin Ramen Mild) can feel unexpectedly oily, and contrasting physiological mechanisms with empirical consumer discourse across 3,643 anonymized Korean YouTube comments.",
   "access_right": "open",
   "license": "CC-BY-4.0",
   "creators": [
     {
-      "name": "HobbyProgrammer5000",
-      "affiliation": "Independent Researcher (github.com/hobby-programmer-5000)"
+      "name": "hobby-programmer-5000",
+      "affiliation": "Independent Researcher"
     }
   ],
+  "description": "<p>A reproducible multidisciplinary quantitative working paper (Korean and English full editions, general-audience essays, Python analysis pipelines, high-resolution charts, and anonymized YouTube Data API v3 comment datasets) examining why two packs of low-capsaicin red-broth deep-fried instant noodles (Ottogi Jin Ramen Mild) can feel unexpectedly oily, and testing sensory-science hypotheses against <strong>3,643 anonymized Korean YouTube comments</strong>.</p><p>Key findings include: (1) synthesizing 23 Crossref-verified peer-reviewed studies showing Korean spiciness comfort stems primarily from lifespan repeated exposure and acquired desensitization rather than a population-wide gene; (2) integrating CAPKO HPLC capsaicinoid measurements (Cho &amp; Kwon, 2020) across 11 Korean instant noodles, demonstrating that Jin Ramen Mild holds 16.0 g fat (8.0 g saturated fat) at a theoretical maximum broth concentration of 1.32 ppm (0.91 ppm pure capsaicin; LPR 25.00 g/kSHU vs. Shin Ramyun 4.71 g/kSHU), creating a <em>Concentration-Invariant Masking vs. Cumulative Lipid Load Paradox</em> across two packs (16.0 g saturated fat, 106.7% Korea DV); and (3) empirical text-mining of 1,018 unambiguous single-product YouTube mentions and 127 Jin Mild vs. Jin Spicy head-to-head comparisons, revealing strong spicy-sensitive self-selection fandom for Jin Mild (23.82% positive, 2.09% dislike, <em>p</em> = 3.0 &times; 10<sup>&minus;6</sup>), reverse sweetness expectancy disconfirmation in Jin Spicy (7.11% vs. 0.26%, <em>p</em> = 2.0 &times; 10<sup>&minus;6</sup>), elevated compensatory toppings in 0 ppm Sarigomtang (9.03%) and high-fat Anseongtangmyeon (7.14%), and 18.9% demand for an intermediate heat tier.</p><p>AI Usage Disclosure: Literature retrieval (OpenAlex, Europe PMC), script implementation, and bilingual editing were assisted by AI tools under the direction and verification of the human author (<code>hobby-programmer-5000</code>). All 23 DOIs were verified against Crossref, all statistical tests were executed reproducibly in Python, and YouTube author identifiers were stripped at ingestion.</p>",
   "keywords": [
     "Korean ramyeon",
     "Jin Ramen Mild",
@@ -25,9 +25,18 @@
   "related_identifiers": [
     {
       "identifier": "https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/",
-      "relation": "isDescribedBy",
-      "scheme": "url"
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/hobby-programmer-5000/korean-ramen-spiciness-study/blob/main/paper_korean_ramen_spiciness_en.md",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://github.com/hobby-programmer-5000/korean-ramen-spiciness-study/blob/main/paper_korean_ramen_spiciness.md",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-workingpaper"
     }
-  ],
-  "notes": "AI tools assisted with literature discovery (OpenAlex/Europe PMC) and analysis script development. All quantitative results, citations (23 Crossref-verified DOIs), and anonymized YouTube Data API v3 statistics were programmatically verified. Author names and channel IDs were stripped during comment ingestion."
+  ]
 }
