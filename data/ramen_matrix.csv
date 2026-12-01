@@ -1,0 +1,12 @@
+product_ko,product_en,brand,capko_code,noodle_type,broth_color,flavor_base,serving_g,water_ml,kcal,fat_g,sat_fat_g,sugar_g,sodium_mg,capko_capsaicinoid_mg,published_shu,shu_note
+진라면 순한맛,Jin Ramen Mild,Ottogi,OTG Jin mild,fried,red_brown,beef_bone_soy,120,500,500,16.0,8.0,4.0,1780,0.66,640,2024년 물량 550->500mL 축소(SHU 640~700대)
+진라면 약간매운맛,Jin Ramen Mildly Spicy,Ottogi,,fried,red,beef_garlic_chili,120,500,510,18.0,9.0,4.0,1760,,1650,2025년 출시(1500~1800 SHU 추정 중간값)
+진라면 매운맛,Jin Ramen Spicy,Ottogi,OTG Jin hot,fried,red,garlic_chili,120,500,500,16.0,8.0,4.6,1760,1.71,3000,CAPKO 2020 실측 1.71mg(리뉴얼 전 ~2000 SHU -> 2024 리뉴얼 후 ~3000 SHU)
+신라면,Shin Ramyun,Nongshim,NS Shin,fried,red,beef_chili,120,550,500,16.0,8.0,4.0,1790,2.10,3400,대표 매운 유탕면 기준점
+신라면 건면,Shin Ramyun Non-Fried,Nongshim,,non_fried,red,beef_chili,97,500,350,3.6,1.2,4.0,1790,,,비유탕 건면 지질 통제 대조군(공식 SHU 미공개)
+안성탕면,Anseongtangmyeon,Nongshim,NS AS,fried,red_brown,doenjang_beef,125,550,525,17.0,9.0,3.0,1790,0.79,640,된장 베이스 향미축 대조군
+사리곰탕면,Sarigomtangmyeon,Nongshim,,fried,white,beef_bone_white,110,550,475,16.0,8.0,3.0,1700,0.00,0,백색 국물 시각단서 대조군(고춧가루 무첨가)
+너구리 순한맛,Neoguri Mild,Nongshim,NS NGR mild,fried,brown_kelp,kelp_udon,120,550,505,15.0,8.0,4.0,1480,0.57,,다시마 우동 국물 대조군
+너구리 얼큰한맛,Neoguri Spicy,Nongshim,NS NGR hot,fried,red,kelp_chili,120,550,490,15.0,8.0,4.0,1760,1.66,2100,다시마 얼큰 국물
+삼양라면 오리지널,Samyang Ramen Original,Samyang,SY SY,fried,red_orange,ham_smoky,120,550,500,16.0,8.0,4.0,1790,0.82,1900,햄·스모키 베이스
+열라면,Yeul Ramen,Ottogi,OTG Yeol,fried,red,garlic_chili_hot,120,500,500,16.0,8.0,4.0,1710,3.31,5013,고자극 국물 상한 대조군

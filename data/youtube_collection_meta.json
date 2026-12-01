@@ -1,0 +1,178 @@
+{
+  "source": "YouTube Data API v3 (official commentThreads.list)",
+  "anonymized": true,
+  "target_per_product": 600,
+  "max_per_video": 150,
+  "products": {
+    "진라면 순한맛": {
+      "n_comments": 600,
+      "n_videos": 9,
+      "videos": [
+        {
+          "video_id": "kvtPkIR-RDM",
+          "title": "최고의 라면 : 진라면 순한맛",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "wjhD9x0C7dY",
+          "title": "진라면 순한맛 왜 먹는 건가요? #shorts",
+          "comments_collected": 37
+        },
+        {
+          "video_id": "Q_TxEh_PmZc",
+          "title": "진라면 순한맛 맛있게 먹기 #라면추천",
+          "comments_collected": 11
+        },
+        {
+          "video_id": "KMIygiOekSk",
+          "title": "진라면 순한맛 이렇게 먹으면 오뚜기도 인정함",
+          "comments_collected": 13
+        },
+        {
+          "video_id": "RVKgfxV3rAw",
+          "title": "6백만 뷰 백종원 1분 라볶이 진라면 순한맛 으로 끓여야 맛있어요 #백종원1분라볶이 #백종원라볶이 #백종원라볶이레시피",
+          "comments_collected": 6
+        },
+        {
+          "video_id": "MzGeywTSRD0",
+          "title": "진라면 순한맛 맛있게 먹는 방법",
+          "comments_collected": 34
+        },
+        {
+          "video_id": "-FP1W2qvUEE",
+          "title": "진라면 순한맛 맛있게 먹는 법",
+          "comments_collected": 7
+        },
+        {
+          "video_id": "1Mw8iNjtqak",
+          "title": "진라면 중간맛 모아두고 비교해봤습니다",
+          "comments_collected": 153
+        },
+        {
+          "video_id": "Qp4L7otOroo",
+          "title": "진라면 컵라면 매운맛 vs 순한맛",
+          "comments_collected": 169
+        }
+      ]
+    },
+    "진라면 매운맛": {
+      "n_comments": 600,
+      "n_videos": 5,
+      "videos": [
+        {
+          "video_id": "nahv8-9RyAU",
+          "title": "진라면 약간매운맛이 나왔다고? 중간맛 먹어봤는데... 흑백리뷰",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "hOSsu5WnItI",
+          "title": "11년만에 리뉴얼 된 진라면 솔직히 말씀드립니다 흑백리뷰",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "bJyimpEV9TQ",
+          "title": "최근 리뉴얼된 진라면 맛?",
+          "comments_collected": 136
+        },
+        {
+          "video_id": "JSdb4B_cpXc",
+          "title": "약간매운맛 진라면 이거 왜 맛있죠?",
+          "comments_collected": 65
+        },
+        {
+          "video_id": "yWTTO2naYXw",
+          "title": "11년만에 진라면 리뉴얼... 솔직히... 흑백리뷰",
+          "comments_collected": 59
+        }
+      ]
+    },
+    "안성탕면": {
+      "n_comments": 600,
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "wcNpqPW2CZg",
+          "title": "제대로 기절하는 안성탕면 미친레시피 #shorts",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "5cArZHl5pXQ",
+          "title": "안성탕면을 싫어했던 이유",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "5fOe2hm2hb0",
+          "title": "80년대 농심의 전성기를 이끈 농심 안성탕면 이야기와 리뷰",
+          "comments_collected": 67
+        },
+        {
+          "video_id": "9THzI4x2cGs",
+          "title": "경상도는 왜 안성탕면을 그렇게 좋아할까?",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "QwJl7um2sh8",
+          "title": "컵라면이 찐이라는 안성탕면",
+          "comments_collected": 17
+        },
+        {
+          "video_id": "n0h-yoADzdg",
+          "title": "순하군 안성탕면이 나왔다고? 흑백리뷰",
+          "comments_collected": 6
+        }
+      ]
+    },
+    "사리곰탕면": {
+      "n_comments": 600,
+      "n_videos": 9,
+      "videos": [
+        {
+          "video_id": "DluZ3LI2HlY",
+          "title": "농심 사리곰탕 잡으러 나온 팔도 진국설렁탕면 흑백리뷰",
+          "comments_collected": 59
+        },
+        {
+          "video_id": "UGvo0XzSIOs",
+          "title": "한 놈만 팬다! 1년 365일 사리곰탕면만 먹으면 생기는 일┃Things that Happen When You Eat Ramen EVERY SINGLE DAY",
+          "comments_collected": 170
+        },
+        {
+          "video_id": "z3ft9bqxWqY",
+          "title": "오뚜기 옛날사골곰탕 vs 농심 사리곰탕 / 곰탕라면배틀",
+          "comments_collected": 12
+        },
+        {
+          "video_id": "gKj0QsHUA70",
+          "title": "사리곰탕 진짜 맛있게 먹는 3가지방법",
+          "comments_collected": 93
+        },
+        {
+          "video_id": "7-Jd_eaxdzQ",
+          "title": "요즘 난리난 사리곰탕 레시피",
+          "comments_collected": 46
+        },
+        {
+          "video_id": "rbw_knoyEB0",
+          "title": "사리곰탕 10배 맛있게 먹는 법",
+          "comments_collected": 15
+        },
+        {
+          "video_id": "yXdqiYRgnh0",
+          "title": "최근 일주일동안 먹었던 것중에 제일 맛있다는 성시경 사리곰탕육개장",
+          "comments_collected": 131
+        },
+        {
+          "video_id": "ILkZZuKxzQk",
+          "title": "실패없는 사리곰탕 진짜 맛있는 레시피 TOP3",
+          "comments_collected": 12
+        },
+        {
+          "video_id": "o3jvJXHeADw",
+          "title": "단돈 2,000원으로 사리곰탕이 유명 육개장 프랜차이즈 맛으로 변신",
+          "comments_collected": 62
+        }
+      ]
+    }
+  },
+  "total_comments": 2400
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Lipid Load, Low Capsaicinoid Concentration, and Red-Broth Expectancy Disconfirmation: A Multidisciplinary Quantitative Analysis of Spicy Instant Noodle Preference and Perceived Oiliness in Korean Mild Ramyeon (KO/EN)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "A reproducible multidisciplinary quantitative study (Korean and English full manuscripts, essays, Python analysis scripts, figures, and anonymized YouTube Data API v3 comment datasets) examining why two packs of low-capsaicin red-broth fried instant noodles (Ottogi Jin Ramen Mild) can feel unexpectedly oily, and contrasting physiological mechanisms with empirical consumer discourse across 3,643 anonymized Korean YouTube comments.",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "HobbyProgrammer5000",
+      "affiliation": "Independent Researcher (github.com/hobby-programmer-5000)"
+    }
+  ],
+  "keywords": [
+    "Korean ramyeon",
+    "Jin Ramen Mild",
+    "capsaicin",
+    "fried noodle lipid load",
+    "trigeminal masking",
+    "expectancy disconfirmation",
+    "sensory-specific satiety",
+    "YouTube discourse analysis",
+    "food science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "AI tools assisted with literature discovery (OpenAlex/Europe PMC) and analysis script development. All quantitative results, citations (23 Crossref-verified DOIs), and anonymized YouTube Data API v3 statistics were programmatically verified. Author names and channel IDs were stripped during comment ingestion."
+}

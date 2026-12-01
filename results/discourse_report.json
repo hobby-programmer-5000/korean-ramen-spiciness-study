@@ -1,0 +1,705 @@
+{
+  "total_reviews": 2400,
+  "products": {
+    "사리곰탕면": {
+      "n_reviews": 600,
+      "sensory_counts": {
+        "oiliness_greasy": 10,
+        "bland_understimulated": 2,
+        "savory_positive": 5,
+        "spicy_refreshing": 5,
+        "expectancy_mismatch": 0,
+        "cumulative_portion_satiety": 4
+      },
+      "sensory_rates_pct": {
+        "oiliness_greasy": 1.67,
+        "bland_understimulated": 0.33,
+        "savory_positive": 0.83,
+        "spicy_refreshing": 0.83,
+        "expectancy_mismatch": 0.0,
+        "cumulative_portion_satiety": 0.67
+      },
+      "sensory_wilson_95ci": {
+        "oiliness_greasy": [
+          0.91,
+          3.04
+        ],
+        "bland_understimulated": [
+          0.09,
+          1.21
+        ],
+        "savory_positive": [
+          0.36,
+          1.94
+        ],
+        "spicy_refreshing": [
+          0.36,
+          1.94
+        ],
+        "expectancy_mismatch": [
+          0.0,
+          0.64
+        ],
+        "cumulative_portion_satiety": [
+          0.26,
+          1.7
+        ]
+      },
+      "oil_or_bland_count": 12,
+      "oil_or_bland_rate_pct": 2.0,
+      "oil_or_bland_95ci": [
+        1.15,
+        3.46
+      ],
+      "topping_counts": {
+        "aged_kimchi_acid": 3,
+        "pepper_trigeminal": 7,
+        "capsaicin_boost": 9,
+        "allium_aroma": 13,
+        "protein_richness": 25
+      },
+      "topping_rates_pct": {
+        "aged_kimchi_acid": 0.5,
+        "pepper_trigeminal": 1.17,
+        "capsaicin_boost": 1.5,
+        "allium_aroma": 2.17,
+        "protein_richness": 4.17
+      },
+      "compensatory_acid_trigeminal_count": 18,
+      "compensatory_acid_trigeminal_rate_pct": 3.0,
+      "compensatory_acid_trigeminal_95ci": [
+        1.91,
+        4.69
+      ],
+      "sensory_topping_pmi": {
+        "spicy_refreshing__x__protein_richness": {
+          "count": 1,
+          "pmi": 2.263
+        },
+        "bland_understimulated__x__allium_aroma": {
+          "count": 1,
+          "pmi": 4.5284
+        },
+        "bland_understimulated__x__capsaicin_boost": {
+          "count": 1,
+          "pmi": 5.0589
+        },
+        "cumulative_portion_satiety__x__protein_richness": {
+          "count": 1,
+          "pmi": 2.585
+        },
+        "cumulative_portion_satiety__x__allium_aroma": {
+          "count": 1,
+          "pmi": 3.5284
+        }
+      }
+    },
+    "안성탕면": {
+      "n_reviews": 600,
+      "sensory_counts": {
+        "oiliness_greasy": 7,
+        "bland_understimulated": 5,
+        "savory_positive": 19,
+        "spicy_refreshing": 12,
+        "expectancy_mismatch": 2,
+        "cumulative_portion_satiety": 1
+      },
+      "sensory_rates_pct": {
+        "oiliness_greasy": 1.17,
+        "bland_understimulated": 0.83,
+        "savory_positive": 3.17,
+        "spicy_refreshing": 2.0,
+        "expectancy_mismatch": 0.33,
+        "cumulative_portion_satiety": 0.17
+      },
+      "sensory_wilson_95ci": {
+        "oiliness_greasy": [
+          0.57,
+          2.39
+        ],
+        "bland_understimulated": [
+          0.36,
+          1.94
+        ],
+        "savory_positive": [
+          2.04,
+          4.89
+        ],
+        "spicy_refreshing": [
+          1.15,
+          3.46
+        ],
+        "expectancy_mismatch": [
+          0.09,
+          1.21
+        ],
+        "cumulative_portion_satiety": [
+          0.03,
+          0.94
+        ]
+      },
+      "oil_or_bland_count": 12,
+      "oil_or_bland_rate_pct": 2.0,
+      "oil_or_bland_95ci": [
+        1.15,
+        3.46
+      ],
+      "topping_counts": {
+        "aged_kimchi_acid": 15,
+        "pepper_trigeminal": 5,
+        "capsaicin_boost": 15,
+        "allium_aroma": 18,
+        "protein_richness": 45
+      },
+      "topping_rates_pct": {
+        "aged_kimchi_acid": 2.5,
+        "pepper_trigeminal": 0.83,
+        "capsaicin_boost": 2.5,
+        "allium_aroma": 3.0,
+        "protein_richness": 7.5
+      },
+      "compensatory_acid_trigeminal_count": 33,
+      "compensatory_acid_trigeminal_rate_pct": 5.5,
+      "compensatory_acid_trigeminal_95ci": [
+        3.94,
+        7.62
+      ],
+      "sensory_topping_pmi": {
+        "oiliness_greasy__x__allium_aroma": {
+          "count": 1,
+          "pmi": 2.2515
+        },
+        "savory_positive__x__protein_richness": {
+          "count": 4,
+          "pmi": 1.489
+        },
+        "savory_positive__x__aged_kimchi_acid": {
+          "count": 3,
+          "pmi": 2.659
+        },
+        "spicy_refreshing__x__capsaicin_boost": {
+          "count": 1,
+          "pmi": 1.737
+        },
+        "spicy_refreshing__x__protein_richness": {
+          "count": 1,
+          "pmi": 0.152
+        },
+        "savory_positive__x__capsaicin_boost": {
+          "count": 1,
+          "pmi": 1.074
+        },
+        "expectancy_mismatch__x__protein_richness": {
+          "count": 1,
+          "pmi": 2.737
+        },
+        "expectancy_mismatch__x__aged_kimchi_acid": {
+          "count": 1,
+          "pmi": 4.3219
+        }
+      }
+    },
+    "진라면 매운맛": {
+      "n_reviews": 600,
+      "sensory_counts": {
+        "oiliness_greasy": 8,
+        "bland_understimulated": 9,
+        "savory_positive": 17,
+        "spicy_refreshing": 9,
+        "expectancy_mismatch": 1,
+        "cumulative_portion_satiety": 3
+      },
+      "sensory_rates_pct": {
+        "oiliness_greasy": 1.33,
+        "bland_understimulated": 1.5,
+        "savory_positive": 2.83,
+        "spicy_refreshing": 1.5,
+        "expectancy_mismatch": 0.17,
+        "cumulative_portion_satiety": 0.5
+      },
+      "sensory_wilson_95ci": {
+        "oiliness_greasy": [
+          0.68,
+          2.61
+        ],
+        "bland_understimulated": [
+          0.79,
+          2.83
+        ],
+        "savory_positive": [
+          1.78,
+          4.49
+        ],
+        "spicy_refreshing": [
+          0.79,
+          2.83
+        ],
+        "expectancy_mismatch": [
+          0.03,
+          0.94
+        ],
+        "cumulative_portion_satiety": [
+          0.17,
+          1.46
+        ]
+      },
+      "oil_or_bland_count": 17,
+      "oil_or_bland_rate_pct": 2.83,
+      "oil_or_bland_95ci": [
+        1.78,
+        4.49
+      ],
+      "topping_counts": {
+        "aged_kimchi_acid": 1,
+        "pepper_trigeminal": 6,
+        "capsaicin_boost": 3,
+        "allium_aroma": 5,
+        "protein_richness": 10
+      },
+      "topping_rates_pct": {
+        "aged_kimchi_acid": 0.17,
+        "pepper_trigeminal": 1.0,
+        "capsaicin_boost": 0.5,
+        "allium_aroma": 0.83,
+        "protein_richness": 1.67
+      },
+      "compensatory_acid_trigeminal_count": 9,
+      "compensatory_acid_trigeminal_rate_pct": 1.5,
+      "compensatory_acid_trigeminal_95ci": [
+        0.79,
+        2.83
+      ],
+      "sensory_topping_pmi": {
+        "spicy_refreshing__x__protein_richness": {
+          "count": 2,
+          "pmi": 3.737
+        },
+        "savory_positive__x__protein_richness": {
+          "count": 3,
+          "pmi": 3.4044
+        },
+        "spicy_refreshing__x__pepper_trigeminal": {
+          "count": 1,
+          "pmi": 3.4739
+        },
+        "savory_positive__x__pepper_trigeminal": {
+          "count": 1,
+          "pmi": 2.5564
+        },
+        "bland_understimulated__x__protein_richness": {
+          "count": 1,
+          "pmi": 2.737
+        },
+        "bland_understimulated__x__capsaicin_boost": {
+          "count": 1,
+          "pmi": 4.4739
+        },
+        "bland_understimulated__x__pepper_trigeminal": {
+          "count": 1,
+          "pmi": 3.4739
+        },
+        "cumulative_portion_satiety__x__capsaicin_boost": {
+          "count": 2,
+          "pmi": 7.0589
+        },
+        "cumulative_portion_satiety__x__pepper_trigeminal": {
+          "count": 1,
+          "pmi": 5.0589
+        },
+        "oiliness_greasy__x__protein_richness": {
+          "count": 2,
+          "pmi": 3.9069
+        },
+        "cumulative_portion_satiety__x__protein_richness": {
+          "count": 1,
+          "pmi": 4.3219
+        },
+        "expectancy_mismatch__x__protein_richness": {
+          "count": 1,
+          "pmi": 5.9069
+        }
+      }
+    },
+    "진라면 순한맛": {
+      "n_reviews": 600,
+      "sensory_counts": {
+        "oiliness_greasy": 2,
+        "bland_understimulated": 4,
+        "savory_positive": 33,
+        "spicy_refreshing": 13,
+        "expectancy_mismatch": 4,
+        "cumulative_portion_satiety": 3
+      },
+      "sensory_rates_pct": {
+        "oiliness_greasy": 0.33,
+        "bland_understimulated": 0.67,
+        "savory_positive": 5.5,
+        "spicy_refreshing": 2.17,
+        "expectancy_mismatch": 0.67,
+        "cumulative_portion_satiety": 0.5
+      },
+      "sensory_wilson_95ci": {
+        "oiliness_greasy": [
+          0.09,
+          1.21
+        ],
+        "bland_understimulated": [
+          0.26,
+          1.7
+        ],
+        "savory_positive": [
+          3.94,
+          7.62
+        ],
+        "spicy_refreshing": [
+          1.27,
+          3.67
+        ],
+        "expectancy_mismatch": [
+          0.26,
+          1.7
+        ],
+        "cumulative_portion_satiety": [
+          0.17,
+          1.46
+        ]
+      },
+      "oil_or_bland_count": 6,
+      "oil_or_bland_rate_pct": 1.0,
+      "oil_or_bland_95ci": [
+        0.46,
+        2.16
+      ],
+      "topping_counts": {
+        "aged_kimchi_acid": 5,
+        "pepper_trigeminal": 3,
+        "capsaicin_boost": 4,
+        "allium_aroma": 2,
+        "protein_richness": 9
+      },
+      "topping_rates_pct": {
+        "aged_kimchi_acid": 0.83,
+        "pepper_trigeminal": 0.5,
+        "capsaicin_boost": 0.67,
+        "allium_aroma": 0.33,
+        "protein_richness": 1.5
+      },
+      "compensatory_acid_trigeminal_count": 11,
+      "compensatory_acid_trigeminal_rate_pct": 1.83,
+      "compensatory_acid_trigeminal_95ci": [
+        1.03,
+        3.25
+      ],
+      "sensory_topping_pmi": {
+        "cumulative_portion_satiety__x__protein_richness": {
+          "count": 1,
+          "pmi": 4.4739
+        },
+        "savory_positive__x__protein_richness": {
+          "count": 1,
+          "pmi": 1.0145
+        },
+        "spicy_refreshing__x__capsaicin_boost": {
+          "count": 1,
+          "pmi": 3.5284
+        }
+      }
+    }
+  },
+  "hypothesis_tests": {
+    "H1_oil_or_bland__jin_mild_vs_진라면 매운맛": {
+      "method": "chi2_yates",
+      "statistic": 4.4328,
+      "p_value": 0.035255,
+      "odds_ratio": 0.346,
+      "rate_a_pct": 1.0,
+      "rate_b_pct": 2.83,
+      "counts": {
+        "k1": 6,
+        "n1": 600,
+        "k2": 17,
+        "n2": 600
+      }
+    },
+    "H1_oiliness_only__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.107909,
+      "odds_ratio": 0.247,
+      "rate_a_pct": 0.33,
+      "rate_b_pct": 1.33,
+      "counts": {
+        "k1": 2,
+        "n1": 600,
+        "k2": 8,
+        "n2": 600
+      }
+    },
+    "H1_bland_only__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.264215,
+      "odds_ratio": 0.441,
+      "rate_a_pct": 0.67,
+      "rate_b_pct": 1.5,
+      "counts": {
+        "k1": 4,
+        "n1": 600,
+        "k2": 9,
+        "n2": 600
+      }
+    },
+    "H2_comp_topping__jin_mild_vs_진라면 매운맛": {
+      "method": "chi2_yates",
+      "statistic": 0.0508,
+      "p_value": 0.821595,
+      "odds_ratio": 1.226,
+      "rate_a_pct": 1.83,
+      "rate_b_pct": 1.5,
+      "counts": {
+        "k1": 11,
+        "n1": 600,
+        "k2": 9,
+        "n2": 600
+      }
+    },
+    "H2_pepper_only__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.506164,
+      "odds_ratio": 0.497,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 1.0,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 6,
+        "n2": 600
+      }
+    },
+    "H2_kimchi_only__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.217576,
+      "odds_ratio": 5.034,
+      "rate_a_pct": 0.83,
+      "rate_b_pct": 0.17,
+      "counts": {
+        "k1": 5,
+        "n1": 600,
+        "k2": 1,
+        "n2": 600
+      }
+    },
+    "H_satiety__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 1.0,
+      "odds_ratio": 1.0,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 0.5,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 3,
+        "n2": 600
+      }
+    },
+    "H1_oil_or_bland__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "statistic": 1.41,
+      "p_value": 0.23505,
+      "odds_ratio": 0.495,
+      "rate_a_pct": 1.0,
+      "rate_b_pct": 2.0,
+      "counts": {
+        "k1": 6,
+        "n1": 600,
+        "k2": 12,
+        "n2": 600
+      }
+    },
+    "H1_oiliness_only__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.178043,
+      "odds_ratio": 0.283,
+      "rate_a_pct": 0.33,
+      "rate_b_pct": 1.17,
+      "counts": {
+        "k1": 2,
+        "n1": 600,
+        "k2": 7,
+        "n2": 600
+      }
+    },
+    "H1_bland_only__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 1.0,
+      "odds_ratio": 0.799,
+      "rate_a_pct": 0.67,
+      "rate_b_pct": 0.83,
+      "counts": {
+        "k1": 4,
+        "n1": 600,
+        "k2": 5,
+        "n2": 600
+      }
+    },
+    "H2_comp_topping__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "statistic": 10.4042,
+      "p_value": 0.001257,
+      "odds_ratio": 0.321,
+      "rate_a_pct": 1.83,
+      "rate_b_pct": 5.5,
+      "counts": {
+        "k1": 11,
+        "n1": 600,
+        "k2": 33,
+        "n2": 600
+      }
+    },
+    "H2_pepper_only__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.725647,
+      "odds_ratio": 0.598,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 0.83,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 5,
+        "n2": 600
+      }
+    },
+    "H2_kimchi_only__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "statistic": 4.1186,
+      "p_value": 0.042413,
+      "odds_ratio": 0.328,
+      "rate_a_pct": 0.83,
+      "rate_b_pct": 2.5,
+      "counts": {
+        "k1": 5,
+        "n1": 600,
+        "k2": 15,
+        "n2": 600
+      }
+    },
+    "H_satiety__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.624374,
+      "odds_ratio": 3.01,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 0.17,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 1,
+        "n2": 600
+      }
+    },
+    "H1_oil_or_bland__jin_mild_vs_사리곰탕면": {
+      "method": "chi2_yates",
+      "statistic": 1.41,
+      "p_value": 0.23505,
+      "odds_ratio": 0.495,
+      "rate_a_pct": 1.0,
+      "rate_b_pct": 2.0,
+      "counts": {
+        "k1": 6,
+        "n1": 600,
+        "k2": 12,
+        "n2": 600
+      }
+    },
+    "H1_oiliness_only__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.037637,
+      "odds_ratio": 0.197,
+      "rate_a_pct": 0.33,
+      "rate_b_pct": 1.67,
+      "counts": {
+        "k1": 2,
+        "n1": 600,
+        "k2": 10,
+        "n2": 600
+      }
+    },
+    "H1_bland_only__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.686716,
+      "odds_ratio": 2.007,
+      "rate_a_pct": 0.67,
+      "rate_b_pct": 0.33,
+      "counts": {
+        "k1": 4,
+        "n1": 600,
+        "k2": 2,
+        "n2": 600
+      }
+    },
+    "H2_comp_topping__jin_mild_vs_사리곰탕면": {
+      "method": "chi2_yates",
+      "statistic": 1.2721,
+      "p_value": 0.259369,
+      "odds_ratio": 0.604,
+      "rate_a_pct": 1.83,
+      "rate_b_pct": 3.0,
+      "counts": {
+        "k1": 11,
+        "n1": 600,
+        "k2": 18,
+        "n2": 600
+      }
+    },
+    "H2_pepper_only__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.341691,
+      "odds_ratio": 0.426,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 1.17,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 7,
+        "n2": 600
+      }
+    },
+    "H2_kimchi_only__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 0.725647,
+      "odds_ratio": 1.672,
+      "rate_a_pct": 0.83,
+      "rate_b_pct": 0.5,
+      "counts": {
+        "k1": 5,
+        "n1": 600,
+        "k2": 3,
+        "n2": 600
+      }
+    },
+    "H_satiety__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "statistic": null,
+      "p_value": 1.0,
+      "odds_ratio": 0.749,
+      "rate_a_pct": 0.5,
+      "rate_b_pct": 0.67,
+      "counts": {
+        "k1": 3,
+        "n1": 600,
+        "k2": 4,
+        "n2": 600
+      }
+    }
+  }
+}

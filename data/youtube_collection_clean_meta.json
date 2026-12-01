@@ -1,0 +1,177 @@
+{
+  "source": "YouTube Data API v3 (confound-filtered pure review/comparison corpus)",
+  "excluded_title_terms": [
+    "레시피",
+    "라볶이",
+    "육개장",
+    "변신",
+    "10배",
+    "미친",
+    "만드는법",
+    "만드는 법",
+    "끓이는법",
+    "끓이는 법",
+    "꿀팁",
+    "조합",
+    "요리",
+    "성시경",
+    "백종원",
+    "약간매운맛",
+    "중간맛"
+  ],
+  "anonymized": true,
+  "target_per_product": 600,
+  "max_per_video": 120,
+  "products": {
+    "진라면 순한맛": {
+      "n_comments": 600,
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "kvtPkIR-RDM",
+          "title": "최고의 라면 : 진라면 순한맛",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "wjhD9x0C7dY",
+          "title": "진라면 순한맛 왜 먹는 건가요? #shorts",
+          "comments_collected": 37
+        },
+        {
+          "video_id": "3Rd-dZWNxk4",
+          "title": "진라면 순한맛.. 해명합니다..",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "5WVnFlMy7vo",
+          "title": "매운맛? 순한맛? 고민NO🖐각종 토핑추가한 진라면 매운맛+순한맛 12봉지 라면먹방 Ramen eating show ASMR",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "LTG_A8d4EcA",
+          "title": "진라면 순한맛 Vs 매운맛",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "Qp4L7otOroo",
+          "title": "진라면 컵라면 매운맛 vs 순한맛",
+          "comments_collected": 23
+        }
+      ]
+    },
+    "진라면 매운맛": {
+      "n_comments": 273,
+      "n_videos": 4,
+      "videos": [
+        {
+          "video_id": "uage9-lO1Zw",
+          "title": "SUB)진라면 매운맛 5봉 도전! 라면 먹방🍜 계란에 김장김치까지 리얼사운드 Jin Ramyeon Mukbang Asmr",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "Hdh0Ol7ri9U",
+          "title": "진라면 매운맛 7개 매운김치 먹방 면상호",
+          "comments_collected": 31
+        },
+        {
+          "video_id": "MvT0zQTdH34",
+          "title": "청양고추 송송 썷어놓은 진라면 매운맛 10봉지",
+          "comments_collected": 18
+        },
+        {
+          "video_id": "UvmYUQXiTAg",
+          "title": "진라면 매운맛에 실비김치까지 이열치열 먹방🔥#만두는필수 #라면먹방",
+          "comments_collected": 89
+        }
+      ]
+    },
+    "안성탕면": {
+      "n_comments": 600,
+      "n_videos": 5,
+      "videos": [
+        {
+          "video_id": "5cArZHl5pXQ",
+          "title": "안성탕면을 싫어했던 이유",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "5fOe2hm2hb0",
+          "title": "80년대 농심의 전성기를 이끈 농심 안성탕면 이야기와 리뷰",
+          "comments_collected": 67
+        },
+        {
+          "video_id": "n0h-yoADzdg",
+          "title": "순하군 안성탕면이 나왔다고? 흑백리뷰",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "th-EKBBElzU",
+          "title": "농심 해물안성탕면 돌직구리뷰. 맛상무",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "9THzI4x2cGs",
+          "title": "경상도는 왜 안성탕면을 그렇게 좋아할까?",
+          "comments_collected": 128
+        }
+      ]
+    },
+    "사리곰탕면": {
+      "n_comments": 600,
+      "n_videos": 10,
+      "videos": [
+        {
+          "video_id": "DluZ3LI2HlY",
+          "title": "농심 사리곰탕 잡으러 나온 팔도 진국설렁탕면 흑백리뷰",
+          "comments_collected": 59
+        },
+        {
+          "video_id": "UGvo0XzSIOs",
+          "title": "한 놈만 팬다! 1년 365일 사리곰탕면만 먹으면 생기는 일┃Things that Happen When You Eat Ramen EVERY SINGLE DAY",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "z3ft9bqxWqY",
+          "title": "오뚜기 옛날사골곰탕 vs 농심 사리곰탕 / 곰탕라면배틀",
+          "comments_collected": 12
+        },
+        {
+          "video_id": "DQE8J0CzHdI",
+          "title": "어떻게 사리곰탕이 만원?!",
+          "comments_collected": 1
+        },
+        {
+          "video_id": "K9WNXC0Cifo",
+          "title": "유튜브 수익정지 확정되고 먹는 야르 사리곰탕",
+          "comments_collected": 135
+        },
+        {
+          "video_id": "gKj0QsHUA70",
+          "title": "사리곰탕 진짜 맛있게 먹는 3가지방법",
+          "comments_collected": 93
+        },
+        {
+          "video_id": "9aL-aiHfLDE",
+          "title": "사리곰탕면이 언급이 적은 이유",
+          "comments_collected": 44
+        },
+        {
+          "video_id": "o8YVWmHmrvc",
+          "title": "공차 사리곰탕 펄국 솔직후기(?)처음엔 엥??싶은데 먹다보면 중독성 있음ㅋㅋ 궁금하면 한번쯤은.. #간식 #간식추천",
+          "comments_collected": 1
+        },
+        {
+          "video_id": "egksX5_yH3M",
+          "title": "사리곰탕면 5봉 먹방… 김치 하나로 게임 끝났습니다",
+          "comments_collected": 47
+        },
+        {
+          "video_id": "BaxTZdXBNxU",
+          "title": "사리곰탕 8봉지에 고기만두 넣어서 총각김치와 먹방~!!  ASMR Mukbang(Eating Show)",
+          "comments_collected": 73
+        }
+      ]
+    }
+  },
+  "total_comments": 2073
+}

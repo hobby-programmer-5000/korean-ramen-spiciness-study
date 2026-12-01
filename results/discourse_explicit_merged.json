@@ -1,0 +1,1106 @@
+{
+  "total_merged_unique": 3643,
+  "single_product_explicit": {
+    "진라면 순한맛": {
+      "n": 382,
+      "counts": {
+        "savory_mild_positive": 27,
+        "spicy_pungent_cue": 19,
+        "overall_like_fandom": 91,
+        "topping_egg_dairy": 10,
+        "oiliness_greasy": 1,
+        "overall_dislike": 8,
+        "topping_kimchi": 3,
+        "bland_understimulated": 3,
+        "topping_pepper": 2,
+        "topping_chili_boost": 5,
+        "topping_allium": 2,
+        "portion_cumulative": 1,
+        "sweetness_heavy": 1
+      },
+      "rates_pct": {
+        "oiliness_greasy": 0.26,
+        "bland_understimulated": 0.79,
+        "sweetness_heavy": 0.26,
+        "savory_mild_positive": 7.07,
+        "spicy_pungent_cue": 4.97,
+        "overall_like_fandom": 23.82,
+        "overall_dislike": 2.09,
+        "topping_kimchi": 0.79,
+        "topping_pepper": 0.52,
+        "topping_chili_boost": 1.31,
+        "topping_egg_dairy": 2.62,
+        "topping_allium": 0.52,
+        "portion_cumulative": 0.26
+      },
+      "wilson_95ci": {
+        "oiliness_greasy": [
+          0.05,
+          1.47
+        ],
+        "bland_understimulated": [
+          0.27,
+          2.28
+        ],
+        "sweetness_heavy": [
+          0.05,
+          1.47
+        ],
+        "savory_mild_positive": [
+          4.9,
+          10.09
+        ],
+        "spicy_pungent_cue": [
+          3.21,
+          7.64
+        ],
+        "overall_like_fandom": [
+          19.82,
+          28.34
+        ],
+        "overall_dislike": [
+          1.06,
+          4.08
+        ],
+        "topping_kimchi": [
+          0.27,
+          2.28
+        ],
+        "topping_pepper": [
+          0.14,
+          1.89
+        ],
+        "topping_chili_boost": [
+          0.56,
+          3.03
+        ],
+        "topping_egg_dairy": [
+          1.43,
+          4.75
+        ],
+        "topping_allium": [
+          0.14,
+          1.89
+        ],
+        "portion_cumulative": [
+          0.05,
+          1.47
+        ]
+      },
+      "neg_sensory_all_count": 4,
+      "neg_sensory_all_pct": 1.05,
+      "comp_topping_count": 9,
+      "comp_topping_pct": 2.36,
+      "comp_topping_95ci": [
+        1.24,
+        4.42
+      ],
+      "samples": {
+        "savory_mild_positive": [
+          "오:래오래 사랑받아 온 국민 라면, 뚜:껑을 열자마자 맛있는 냄새가 퍼지네. 기:분 좋은 매콤함과 깊은 국물 맛, 진:하고 구수한 육수가 일품이라네. 라:면 중에 으뜸인 이 맛은 면:발까지 쫄깃해서 멈출 수",
+          "오랫동안 질리지 않는 뚜렷한 구수함 기분까지 좋아지는 진하고 깊은 라면에 면발도 쫄깃하다 순해서 부담없고 한 번 먹으면 맛도 깔금한 진순이!",
+          "오뚜기에서 만든 라면 중에 뚜렷하게 기억나는 그이름 기가 막히게 맛있는 라면이 있지 진짜 맛있는 진라면 순한맛은 면발이 쫄깃하고 면발이 깊고 순하고 부드러는 매력 덕분에 한번 맛보면 자꾸 생각나는 맛있는 진"
+        ],
+        "spicy_pungent_cue": [
+          "오:래오래 사랑받아 온 국민 라면, 뚜:껑을 열자마자 맛있는 냄새가 퍼지네. 기:분 좋은 매콤함과 깊은 국물 맛, 진:하고 구수한 육수가 일품이라네. 라:면 중에 으뜸인 이 맛은 면:발까지 쫄깃해서 멈출 수",
+          "오 : 오래오래 사랑받아온 라면. 뚜 : 뚜껑을 여는 순간 맛있는 냄새가 퍼지네 기 : 기분 좋은 약간의 매콤함과 아이들의 사랑, 진 : 진하고 구수한 육수가 일품이지 라 : 라면중의 라면인 사랑받아온 진순",
+          "오:오~ 뚜:뚜빼기로 먹고싶다 기:기름있으면 맛 없는 진:진라면은 그냥 라면 보다 라:라면 맛이 다르다 면:면은 맛있고 순:순한맛이여서 안 맵고 한:한 식당에서도 라면 끄려도 맛이 다르다 맛:맛있는 진순이"
+        ],
+        "overall_like_fandom": [
+          "진순파 모여!~ ㅜ ㅜ",
+          "오늘도 진순을 먹자 뚜껑을 열자마자 김이 줄줄 나온다 기부니가 좋아지는 이맛 진짜로 맛있다 라면중에서 최고의 라면 면발이 아주 쫄깃하다 순한맛이어서 한국인도 외국인도 맵질이도 먹을수있다 맛의 대왕. 진순",
+          "진순파로 3행시 해보겠습니다. 진라면 순한맛들의 팬들은 순하게(?) 다른 라면파를 팰 수 있고 파처럼 돼고 싶지않으면 순한맛이 최고다😊"
+        ],
+        "topping_egg_dairy": [
+          "오:오늘날까지 우리 배를 채워준 여러 라면들 뚜:뚜렷한 개성을 가진 라면도있고 맛있는 라면도있다. 하지만 기:기억에 남는 내 첫라면은 어머니가 끓여준 진:진한국물에 진라면 라:라(아)직도 기억나는 계란을 푼",
+          "준비물 : 진라면 순한맛, 달걀, 참기름, 참깨 + 후추 . 1. 냄비에 물은 2컵 (360ml)만 넣고 처음부터 끝까지 센불! 2. 후레이크는 전부 넣고 분말 스프는 50~70%만 넣어요. 3. 면을 넣고",
+          "진라면 순한맛 맛있게 먹는 방법은, 진라면 후 레이크에 있는 고기 건더기를 분리해서 버리삼.. 두부반모에~콩나물 넣어서 팔팔 끓여서 먹으면 진자 맛있음. 참고로 진라면 순한맛은 계란이 잘 어울림... 포인트"
+        ],
+        "oiliness_greasy": [
+          "핵불닭 먹는 중딩인데 진순 좋아해요ㅠㅠ 느끼한 거 못 먹는데 진순은 너무 좋아요"
+        ],
+        "overall_dislike": [
+          "오 오랫동안 뚜 뚜렷하게 기 기억하고있는 진 진하고 맛있는 라 라면에 면 면발까지 뛰어나고 순 순한맛에 푹빠져 한 한동안 먹게 되는 맛 맛이다 혹시 고정 되나요? 제발 고정 해주시길",
+          "진순 극혐하는 사람 특 : 한 번도 안 먹어 봄",
+          "진라면 순한맛 맛있게 먹는 방법은, 진라면 후 레이크에 있는 고기 건더기를 분리해서 버리삼.. 두부반모에~콩나물 넣어서 팔팔 끓여서 먹으면 진자 맛있음. 참고로 진라면 순한맛은 계란이 잘 어울림... 포인트"
+        ],
+        "topping_kimchi": [
+          "진순에 김치 넣어서 먹으면 군침이 싹 도노",
+          "순한맛 먹을때 김치가 먹고싶어진 이유 :안매워서",
+          "저는 순한맛이 좋던데 먹갱님은 다 좋아하시는군용!! 거기다가 치즈토핑 까지!!! 오이소박이 김치도 다 맛있겠습니당!!"
+        ],
+        "bland_understimulated": [
+          "진순 너무 싱겁긴한데 ㄹㅇ 맛은 좋음",
+          "진순파인데 더 맛있어졌음. 계란+치즈 라면으로 끓여 먹는데 예전 밍밍 단맛 줄고 감칠맛 더 올라감. 온라인 선 가끔 리뉴얼 제품 판매라 해 놓고 이전 제품 재고 파는 데가 있어 마트 가서 직접 구매하는 중.",
+          "어허??? 주말님 이분 이거 선넘으시네??? 진순이???? 진순이???? 뿌셔먹기도 애매한 진순이???? 취향은 존중해드려야죠~ (젠틀)"
+        ],
+        "topping_pepper": [
+          "너무 하네 진순이 얼마나 맛잇는데요 마늘 고추가루 후추 넣어 먹으면 존맛",
+          "준비물 : 진라면 순한맛, 달걀, 참기름, 참깨 + 후추 . 1. 냄비에 물은 2컵 (360ml)만 넣고 처음부터 끝까지 센불! 2. 후레이크는 전부 넣고 분말 스프는 50~70%만 넣어요. 3. 면을 넣고"
+        ],
+        "topping_chili_boost": [
+          "너무 하네 진순이 얼마나 맛잇는데요 마늘 고추가루 후추 넣어 먹으면 존맛",
+          "중간 맛 아닙니다. 진순 베이스에 끝 맛이 살짝 매운 고추가루맛",
+          "진순이 전더 맛있어요 맛있는 국물 진순이 고춧가루 진짜 조금들어간 맛"
+        ],
+        "topping_allium": [
+          "너무 하네 진순이 얼마나 맛잇는데요 마늘 고추가루 후추 넣어 먹으면 존맛",
+          "저 진순파인데 확실히 더 맛있어졌어요! 면에서 마늘맛은 잘 모르겠는데, 쫄깃해졌어요. 국물도 뭔가 더 깊어졌음"
+        ],
+        "portion_cumulative": [
+          "해외에서 순한맛만 먹는 사람인데 순한맛도 먹다보면 맵습니다 .. ㅋㅋㅋㅋㅋㅋㅋㅋ"
+        ],
+        "sweetness_heavy": [
+          "진순파인데 더 맛있어졌음. 계란+치즈 라면으로 끓여 먹는데 예전 밍밍 단맛 줄고 감칠맛 더 올라감. 온라인 선 가끔 리뉴얼 제품 판매라 해 놓고 이전 제품 재고 파는 데가 있어 마트 가서 직접 구매하는 중."
+        ]
+      }
+    },
+    "진라면 매운맛": {
+      "n": 197,
+      "counts": {
+        "spicy_pungent_cue": 136,
+        "overall_dislike": 23,
+        "overall_like_fandom": 17,
+        "savory_mild_positive": 3,
+        "topping_egg_dairy": 4,
+        "sweetness_heavy": 14,
+        "oiliness_greasy": 3,
+        "topping_pepper": 3,
+        "topping_allium": 3,
+        "bland_understimulated": 2,
+        "portion_cumulative": 2,
+        "topping_kimchi": 2,
+        "topping_chili_boost": 1
+      },
+      "rates_pct": {
+        "oiliness_greasy": 1.52,
+        "bland_understimulated": 1.02,
+        "sweetness_heavy": 7.11,
+        "savory_mild_positive": 1.52,
+        "spicy_pungent_cue": 69.04,
+        "overall_like_fandom": 8.63,
+        "overall_dislike": 11.68,
+        "topping_kimchi": 1.02,
+        "topping_pepper": 1.52,
+        "topping_chili_boost": 0.51,
+        "topping_egg_dairy": 2.03,
+        "topping_allium": 1.52,
+        "portion_cumulative": 1.02
+      },
+      "wilson_95ci": {
+        "oiliness_greasy": [
+          0.52,
+          4.38
+        ],
+        "bland_understimulated": [
+          0.28,
+          3.63
+        ],
+        "sweetness_heavy": [
+          4.28,
+          11.57
+        ],
+        "savory_mild_positive": [
+          0.52,
+          4.38
+        ],
+        "spicy_pungent_cue": [
+          62.27,
+          75.08
+        ],
+        "overall_like_fandom": [
+          5.46,
+          13.38
+        ],
+        "overall_dislike": [
+          7.91,
+          16.91
+        ],
+        "topping_kimchi": [
+          0.28,
+          3.63
+        ],
+        "topping_pepper": [
+          0.52,
+          4.38
+        ],
+        "topping_chili_boost": [
+          0.09,
+          2.82
+        ],
+        "topping_egg_dairy": [
+          0.79,
+          5.1
+        ],
+        "topping_allium": [
+          0.52,
+          4.38
+        ],
+        "portion_cumulative": [
+          0.28,
+          3.63
+        ]
+      },
+      "neg_sensory_all_count": 16,
+      "neg_sensory_all_pct": 8.12,
+      "comp_topping_count": 6,
+      "comp_topping_pct": 3.05,
+      "comp_topping_95ci": [
+        1.4,
+        6.48
+      ],
+      "samples": {
+        "spicy_pungent_cue": [
+          "마라탕매운맛먹어봤으면 ㅜ ㅜ ㅜ ㅜ",
+          "진라면 약간매운맛도 맛있ㅇ는데 약매파도 껴주시나요",
+          "이럴꺼면 그냥 매운맛먹어~~"
+        ],
+        "overall_dislike": [
+          "진매도 매운건 아냐 열라면 안먹어 봤구나..ㅋ",
+          "진매 리메이크된 이후로 맛이 없어져서 안 먹는데 약매 평을보니 나중에 한번 사 먹어봐야겠네요",
+          "진매 리뉴얼되고 개맛없어짐 맵기만 더 매워졌고 감칠맛은 아예 실종됨"
+        ],
+        "overall_like_fandom": [
+          "진매파는 너무 당연한거라 댓글 안다는겁니다",
+          "진매컵이 ㄹㅇ 컵라면 육개장 다음으로 제일 맛있음",
+          "진매지~ 진매 내 최애임❤️❤️❤️❤️"
+        ],
+        "savory_mild_positive": [
+          "진매 리뉴얼되고 개맛없어짐 맵기만 더 매워졌고 감칠맛은 아예 실종됨",
+          "매운맛 리뉴얼되고 감칠맛도 매운맛에 가려져서 요즘 안사먹는데 중간맛 정식출시 해줬으면 좋겠다",
+          "매운맛 맛없음... 감칠맛이없음"
+        ],
+        "topping_egg_dairy": [
+          "매운맛에 계란 올리면 겁나게 맛있어서 매운맛",
+          "예전에는 진라면 매운맛에 계란 풀어 넣어서 쫄여먹는거 좋아했는데, 리뉴얼된거로 그렇게 먹어보니깐 면발이 팅팅 불어가지고 쫄여먹으면 맛 드럽게 없어짐.",
+          "진매 제일 좋아했는데 요즘엔 그냥 끓여먹어도 맛없고 치즈 넣어도 맛없고 스팸넣어도 맛없고 새우 넣어도 맛없고 계란 파 넣어도 국물맛이 이상해짐"
+        ],
+        "sweetness_heavy": [
+          "지금 매운맛은 기존 매운맛에서 단맛 덜해지고 더 매워진건데 왠지 약간매운맛이 이전 매운맛 맛일듯?",
+          "매운맛은 먹으면 끝맛이 이상하게 거슬리는 단맛이 있음..그것때문에 정착을 못하겠음..",
+          "근데 진짜 진매 개맛있음. 예전보다 단맛은 줄고, 매운맛이 올라간 느낌임"
+        ],
+        "oiliness_greasy": [
+          "오오 진매 그 특유의 물리는 단맛때문에 별로였는데 함 다시 사먹어봐야겠네요",
+          "매운맛은 진하게 매워졌어. 느글 거리 다고 할까. 근디 건더기 중량 추가는 전혀 모르겠더라.",
+          "라면 한종류만 한박스 쟁여놓고 먹어서 주로 진매 사먹는데 국물이 약간 달아서 먹다보면 물려서 좀 그랬는데 단맛을 없앴다고??? ㄱㅇㄷ"
+        ],
+        "topping_pepper": [
+          "진매만 먹어봤는데 더 맛잇어 지긴 했음... 전체적으로 후추의 매윤맛이 느껴짐",
+          "진라면 좋아했는데 진짜 이제 개쓰레기됐음 매운맛누가 끓이기만하면 목아프고 코아프고 바로앞에서 후추폭탄 맞는느낌 진짜 별로임",
+          "제가 얼마전에 위수술을 받아서 한동안 죽만 먹다보니 매운맛에 내성이 완전히 사라져 후추가 약간만 들어가도 속에서 받지를 않더라구요... 그럼에도 한국인인지라 라면이 너무 먹고싶을때가 있는데 너무 감사한 제품"
+        ],
+        "topping_allium": [
+          "진매 제일 좋아했는데 요즘엔 그냥 끓여먹어도 맛없고 치즈 넣어도 맛없고 스팸넣어도 맛없고 새우 넣어도 맛없고 계란 파 넣어도 국물맛이 이상해짐",
+          "본영상 뜬 거 보자마자 진매 사와서 먹었는데 조금 더 맵다고 느껴지고 면발에서 진짜 마늘풍미 났던 듯 맵찔이 누나는 이제 매워하길래 집에 잔뜩 사다놨다ㅋㅋㅋ",
+          "안녕하세요 오늘은 진라면 매운맛 5봉지 먹방~!🍜🍜 라면이 너무 먹고싶은데 몇개까지 먹을 수 있는지 궁금한거예요 그래서 한번 질릴 때까지 먹어보려고 이렇게 가져왔습니당! 평소 먹방할 때 3봉 정도 끓이다가 "
+        ],
+        "bland_understimulated": [
+          "이번에 진라면 사먹었더니 밍밍해서 매운맛만 느껴지길래 내 입맛이 변했나했는데 라면맛이 변한거였네;; 전에 열라면이 이런맛이 나서 안사먹었는데 진라면 너무 맛없어짐;;;",
+          "진맵 리뉴얼 봉지면 먹었는데 리뉴얼전이 그나마 얼큰할지경임ㅋㅋㅋㅋㅋㅋㅋㅋ그냥 매운맛이랑 단맛이랑 따로놀고 애매하게 매운맛임 열라면도 그렇고 오뚜기 라면이 달긴한듯"
+        ],
+        "portion_cumulative": [
+          "라면 한종류만 한박스 쟁여놓고 먹어서 주로 진매 사먹는데 국물이 약간 달아서 먹다보면 물려서 좀 그랬는데 단맛을 없앴다고??? ㄱㅇㄷ",
+          "오늘저녁제육볶음준비했는데조금만먹고야식으로진매먹어야될거같네요ㅎㅎ간만에2봉오바하셨으니우유꼭드세요ㅎㅎ목요일본방시간에아마운전하고부산가는중일거같아요!본방못봐도나중에영상많이볼께요!부산첫방문지는깡돼후가될거같애요ㅎㅎ대기많"
+        ],
+        "topping_kimchi": [
+          "안녕하세요 오늘은 진라면 매운맛 5봉지 먹방~!🍜🍜 라면이 너무 먹고싶은데 몇개까지 먹을 수 있는지 궁금한거예요 그래서 한번 질릴 때까지 먹어보려고 이렇게 가져왔습니당! 평소 먹방할 때 3봉 정도 끓이다가 ",
+          "진라면 매운맛 가장좋아하는데 묶은김치넣어끓이면 헐씬맛있어용^❤^😊"
+        ],
+        "topping_chili_boost": [
+          "매운맛 없애고 나온건데 청양고추 추가하래 ㅋㅋㅋㅋ"
+        ]
+      }
+    },
+    "안성탕면": {
+      "n": 238,
+      "counts": {
+        "topping_egg_dairy": 28,
+        "topping_chili_boost": 8,
+        "overall_like_fandom": 38,
+        "topping_kimchi": 8,
+        "topping_allium": 5,
+        "overall_dislike": 15,
+        "bland_understimulated": 4,
+        "savory_mild_positive": 14,
+        "portion_cumulative": 5,
+        "topping_pepper": 1,
+        "sweetness_heavy": 1,
+        "spicy_pungent_cue": 9,
+        "oiliness_greasy": 4
+      },
+      "rates_pct": {
+        "oiliness_greasy": 1.68,
+        "bland_understimulated": 1.68,
+        "sweetness_heavy": 0.42,
+        "savory_mild_positive": 5.88,
+        "spicy_pungent_cue": 3.78,
+        "overall_like_fandom": 15.97,
+        "overall_dislike": 6.3,
+        "topping_kimchi": 3.36,
+        "topping_pepper": 0.42,
+        "topping_chili_boost": 3.36,
+        "topping_egg_dairy": 11.76,
+        "topping_allium": 2.1,
+        "portion_cumulative": 2.1
+      },
+      "wilson_95ci": {
+        "oiliness_greasy": [
+          0.66,
+          4.24
+        ],
+        "bland_understimulated": [
+          0.66,
+          4.24
+        ],
+        "sweetness_heavy": [
+          0.07,
+          2.34
+        ],
+        "savory_mild_positive": [
+          3.54,
+          9.63
+        ],
+        "spicy_pungent_cue": [
+          2.0,
+          7.03
+        ],
+        "overall_like_fandom": [
+          11.86,
+          21.16
+        ],
+        "overall_dislike": [
+          3.86,
+          10.14
+        ],
+        "topping_kimchi": [
+          1.71,
+          6.49
+        ],
+        "topping_pepper": [
+          0.07,
+          2.34
+        ],
+        "topping_chili_boost": [
+          1.71,
+          6.49
+        ],
+        "topping_egg_dairy": [
+          8.27,
+          16.48
+        ],
+        "topping_allium": [
+          0.9,
+          4.82
+        ],
+        "portion_cumulative": [
+          0.9,
+          4.82
+        ]
+      },
+      "neg_sensory_all_count": 9,
+      "neg_sensory_all_pct": 3.78,
+      "comp_topping_count": 17,
+      "comp_topping_pct": 7.14,
+      "comp_topping_95ci": [
+        4.51,
+        11.14
+      ],
+      "samples": {
+        "topping_egg_dairy": [
+          "안성탕면은 고춧가루 넣고 계란 풀어서 먹으면 최고입니다. 여기서 추가로 생김 가스렌지에 살짝 구워서 김가루 올려 먹으면 극락",
+          "안성탕면에 계란은 짱인거 맞음 !!!!",
+          "계란좋아하시면 계란4개넣고 끓여보세요 안성탕면은 가능함 맛있습니다"
+        ],
+        "topping_chili_boost": [
+          "안성탕면은 고춧가루 넣고 계란 풀어서 먹으면 최고입니다. 여기서 추가로 생김 가스렌지에 살짝 구워서 김가루 올려 먹으면 극락",
+          "안성탕면은 계란 하나 넣고 고추가루 한슫갈 넣으면 맛 있더군요",
+          "안성탕면의 최대장점이라면 당연코 자극적이지않으면서도 구수해서 넣어 먹을 수 있는 재료가 많다는거임. 떡국떡넣어도 맛있고 계란풀고 청양고추 송송썰어도 맛있고 시원하게 콩나물,파넣어도 맛있고 생나물넣어도 맛있음"
+        ],
+        "overall_like_fandom": [
+          "안성탕면은 고춧가루 넣고 계란 풀어서 먹으면 최고입니다. 여기서 추가로 생김 가스렌지에 살짝 구워서 김가루 올려 먹으면 극락",
+          "안성탕면은 멸치칼국수랑 같이 끓여먹으면 존맛임",
+          "안성탕면은 그냥 경상도에 계속 살고있는사람이 해먹는게 최고임"
+        ],
+        "topping_kimchi": [
+          "개인적으로 안성탕면은 김치넣고 끓여 먹는게 제일 맛남.",
+          "안성탕면은 그냥 계란 넣고 휘젓고 뚜껑 1분정도 닫고 약간 퍼지면서 김치랑 먹음 개 꿀맛이지ㅋㅋㅋ선넘네ㅋㅋㅋ",
+          "안성탕면은 그냥 면넣고 스프넣고 계란 하나 끝!! 배고프면 그냥 그게 1등이다 마지막에 밥말아서 김치랑 먹으면 그냥 끝이지"
+        ],
+        "topping_allium": [
+          "안성탕면은 계란은 막 휘저어서 풀고 대파한개몽땅 넣고 참기름 한방울만 넣으면 지림",
+          "이거 진짜 맞다 우리엄마 젊었을 적 음식 솜씨가 없었고 난 입맛이 까다로워서 엄마가 한 게 맛이없었는데 그 중 이상하게 맛이 좋았던 게 안성탕면이었다 왜지? 엄마가 끓인 안성탕면은 왜 맛있지? 관찰한 결과 ",
+          "일단.. 안성탕면은 있고... 간마늘하고 미원을 구하러 가야겠군...."
+        ],
+        "overall_dislike": [
+          "이거 맛없음...그냥 안성탕면이더괜찮음",
+          "안성탕은 저래 우야함. 기냥 밍밍. 해서 한박스 걍 버려버린적있다. 사하구 하단동에서 부산 이다",
+          "안성탕면 자체가 맛없어"
+        ],
+        "bland_understimulated": [
+          "안성탕은 저래 우야함. 기냥 밍밍. 해서 한박스 걍 버려버린적있다. 사하구 하단동에서 부산 이다",
+          "초창기 안성탕면의 맛은 끓이면 나는 새우냄새같은맛과 찐한 소고기된장찌개같은맛이 나는 칼칼한 맛이었는데 지금은 밍밍한 맛이되었죠",
+          "밍밍한 라면인데 그 밍밍한 맛에 빠지면 한동안 안성탕면 먹게 됨"
+        ],
+        "savory_mild_positive": [
+          "안성탕면은기본조리방법대로먹으면 감칠맛짱이고국물도시원",
+          "안성탕면이. 면발은 최고 고소합니다ᆢ",
+          "라면들중에 안성탕면이 진짜 뭔가 든든한 한끼 먹은 느낌을 주는 라면임. 구수하고. 개인적으로 익은 김치에 오뎅 넣어서 먹는데. 진짜 맛남."
+        ],
+        "portion_cumulative": [
+          "경북 사는데 경상도는 어른들이 안성탕면만 먹었음 그거때문에 질려서 안먹음 제일 싫어...",
+          "안성탕면 생라면 먹기 좋은게 면이 두개라 양이 두배인 느낌",
+          "예전에 정말 맛있게 먹었었는데 요즘에 사먹지 않는 이유가 너무 느끼하더라구요 뭐 물론 제가 그렇게 느끼는것이지만 라면을 목숨처럼 생각하는 1인으로서 먹다보면 질려지는맛으로 ... ㅠㅠ 옛날 안성탕면이 그립네"
+        ],
+        "topping_pepper": [
+          "안성 탕면이랑 비슷한 라면 있습니다 노브랜드 라면에 '라면 한그릇 ' 이라고 하는 제품 있는데 딱 안성탕면 비슷한 맛 건더기 스프도 없는 그 구성 그래서 이런 라면은 집에 파 ,후추 정도만 있으면 싼맛에는 "
+        ],
+        "sweetness_heavy": [
+          "안성탕면이 안맵고 조금 달달느낌도 나고 계란풀어먹기 너무 좋았음"
+        ],
+        "spicy_pungent_cue": [
+          "안성탕면이 안맵고 조금 달달느낌도 나고 계란풀어먹기 너무 좋았음",
+          "초창기 안성탕면의 맛은 끓이면 나는 새우냄새같은맛과 찐한 소고기된장찌개같은맛이 나는 칼칼한 맛이었는데 지금은 밍밍한 맛이되었죠",
+          "예전 90년대 초 안성탕면이랑 지금이랑 국물 감칠맛? 꽤 차이납니다 안성탕면 V브이 얼큰한맛 버전 안성탕면 칼칼한 국물 쫄깃한 면발맛 잊을수 없네요 😅 현재는 얼큰한맛 없고 구수하고 짭짤한 된장찌게 베이스맛"
+        ],
+        "oiliness_greasy": [
+          "예전에 정말 맛있게 먹었었는데 요즘에 사먹지 않는 이유가 너무 느끼하더라구요 뭐 물론 제가 그렇게 느끼는것이지만 라면을 목숨처럼 생각하는 1인으로서 먹다보면 질려지는맛으로 ... ㅠㅠ 옛날 안성탕면이 그립네",
+          "제주사람인데 나도 된장맛같은거 좋아해서 안성탕면젤좋아하는데 요새들어 왜이리 느끼해진기분이들지ㅠ",
+          "새우와 오징어가 발가락만 담그고 간 국물... 맛상무님 입맛 제대로 정확하신데 표정에서 그 맛을 읽어버렸어요~ 중고등학교땐 안성탕면 오리지날만 먹었는데 오래 먹다가 보니 약간 느끼한 것도 같고 맛도 변한 것"
+        ]
+      }
+    },
+    "사리곰탕면": {
+      "n": 144,
+      "counts": {
+        "overall_like_fandom": 21,
+        "overall_dislike": 7,
+        "topping_kimchi": 7,
+        "topping_egg_dairy": 3,
+        "portion_cumulative": 3,
+        "spicy_pungent_cue": 1,
+        "topping_allium": 4,
+        "topping_pepper": 6,
+        "oiliness_greasy": 1
+      },
+      "rates_pct": {
+        "oiliness_greasy": 0.69,
+        "bland_understimulated": 0.0,
+        "sweetness_heavy": 0.0,
+        "savory_mild_positive": 0.0,
+        "spicy_pungent_cue": 0.69,
+        "overall_like_fandom": 14.58,
+        "overall_dislike": 4.86,
+        "topping_kimchi": 4.86,
+        "topping_pepper": 4.17,
+        "topping_chili_boost": 0.0,
+        "topping_egg_dairy": 2.08,
+        "topping_allium": 2.78,
+        "portion_cumulative": 2.08
+      },
+      "wilson_95ci": {
+        "oiliness_greasy": [
+          0.12,
+          3.83
+        ],
+        "bland_understimulated": [
+          0.0,
+          2.6
+        ],
+        "sweetness_heavy": [
+          0.0,
+          2.6
+        ],
+        "savory_mild_positive": [
+          0.0,
+          2.6
+        ],
+        "spicy_pungent_cue": [
+          0.12,
+          3.83
+        ],
+        "overall_like_fandom": [
+          9.74,
+          21.27
+        ],
+        "overall_dislike": [
+          2.37,
+          9.69
+        ],
+        "topping_kimchi": [
+          2.37,
+          9.69
+        ],
+        "topping_pepper": [
+          1.92,
+          8.79
+        ],
+        "topping_chili_boost": [
+          0.0,
+          2.6
+        ],
+        "topping_egg_dairy": [
+          0.71,
+          5.95
+        ],
+        "topping_allium": [
+          1.09,
+          6.92
+        ],
+        "portion_cumulative": [
+          0.71,
+          5.95
+        ]
+      },
+      "neg_sensory_all_count": 1,
+      "neg_sensory_all_pct": 0.69,
+      "comp_topping_count": 13,
+      "comp_topping_pct": 9.03,
+      "comp_topping_95ci": [
+        5.35,
+        14.83
+      ],
+      "samples": {
+        "overall_like_fandom": [
+          "이거 개인적으로 사리곰탕보다 맛있음.. 더 설렁탕같은 느낌",
+          "가성비 좋고 맛도 좋아요. 사리곰탕보다! ㅎ 더 맛있음",
+          "사리곰탕 처음에 나올때는 맛있었는데 면이 달라져서 맛없어졌음 그래서. 팔도가 더 맛있다"
+        ],
+        "overall_dislike": [
+          "사리곰탕 처음에 나올때는 맛있었는데 면이 달라져서 맛없어졌음 그래서. 팔도가 더 맛있다",
+          "사리곰탕 라면 면은 맛없고 국물은 개쩔음 ㄹㅇㅋㅋ",
+          "사리곰탕은 ㄷㅊ고 컵라면임 님아 봉지는 맛없음"
+        ],
+        "topping_kimchi": [
+          "나도 군바리때 종교활동가면 초코파이보다 군종병 고참이 연대 교회 앞 상점에서 자유롭게 컵라면❤사먹게 해줘서 그때최애❤라면이 사리곰탕이었고 상점사장님이 정많고 좋은분이라 뜨거운 물뿐만아니라 김치도 내 주시고 ",
+          "대충 고기 삶아서 초벌로 삶아주고 사리곰탕에 냅다 고기 넣고 햇반 넣으면 걍 돼지곰탕국밥 뚝딱임 맛김치에 얹혀서 먹으면 그날 하루 속 편함",
+          "오늘은 맛있는 사리곰탕에 이리온김치~👍 후루룩 후루룩 아~작 아~작 김치씹는소리~😅😅 맛있겠다 ~😅😅 항상 너무 맛게드셔서 정말 보기 좋습니다~😊 맛나게 드시는 영상 잘봤고요 낼도 다시 올께요 ~🫡🫡"
+        ],
+        "topping_egg_dairy": [
+          "대학생 때, 돈이 너무 없어서 몸보신해야겠다 하는 날엔 사리곰탕 컵라면에 계란 한두개 넣어서 먹었는데...그 추억이 떠오르네",
+          "그냥 사리곰탕 치즈라면인데 파스타라니...",
+          "사리곰탕은 무조건 계란풀어야되는데..흐엉😢근데 오빠김치항상늘 맛나게 보이눙데 어데서사욥?!"
+        ],
+        "portion_cumulative": [
+          "대학생 때, 돈이 너무 없어서 몸보신해야겠다 하는 날엔 사리곰탕 컵라면에 계란 한두개 넣어서 먹었는데...그 추억이 떠오르네",
+          "대파2개에 사리곰탕2개가맞음 근데 맛있음 진짜해장됨",
+          "와 생각해보니까 사리곰탕은 2개이상 먹어본적이 없네 다른라면은 다 4개씩 먹엇는데 생각의 전환 발상 실천 전부 존경합니다"
+        ],
+        "spicy_pungent_cue": [
+          "노브랜드 떡볶이에 사리곰탕 같이 넣어서 끓이면 진짜 얼큰하고 깊은 맛이 남."
+        ],
+        "topping_allium": [
+          "사리곰탕라면 + 차슈 + 마늘 + 쇼유 : 일본 라멘 돈코츠 완성 😊",
+          "기타 이외 사리곰탕 국물에 만두랑 떡 넣으면 초간편 만두국 완성😊😊😊 조금 더 호화롭게 가고 싶다면 사리곰탕에 간장,다진 마늘,간장에 볶은 돼지고기 옅게 자른거 넣으면 돈코츠 라멘 완성😊😊😊 개인적으로 사리",
+          "대파2개에 사리곰탕2개가맞음 근데 맛있음 진짜해장됨"
+        ],
+        "topping_pepper": [
+          "사리곰탕에 우삼겹넣고 끓이면 설렁탕 저리가라됨ㅋ 끝에 파랑 후추는 꼭 뿌려줘야함",
+          "사리곰탕 그냥먹으면 후추맛밖에안나던데 사리곰탕이 아니라 후추탕임",
+          "사리곰탕에 다 끓여놓고 후추 톡톡하면 순후추라면 됩니다 훨~ 맛있어요~"
+        ],
+        "oiliness_greasy": [
+          "사리곰탕은 푹 빠졌을때 미친듯이 먹었다가 물려서 손도 안댐"
+        ]
+      }
+    },
+    "신라면": {
+      "n": 57,
+      "counts": {
+        "savory_mild_positive": 2,
+        "spicy_pungent_cue": 3,
+        "topping_pepper": 1,
+        "overall_dislike": 6,
+        "overall_like_fandom": 5,
+        "sweetness_heavy": 1,
+        "topping_egg_dairy": 1,
+        "portion_cumulative": 1
+      },
+      "rates_pct": {
+        "oiliness_greasy": 0.0,
+        "bland_understimulated": 0.0,
+        "sweetness_heavy": 1.75,
+        "savory_mild_positive": 3.51,
+        "spicy_pungent_cue": 5.26,
+        "overall_like_fandom": 8.77,
+        "overall_dislike": 10.53,
+        "topping_kimchi": 0.0,
+        "topping_pepper": 1.75,
+        "topping_chili_boost": 0.0,
+        "topping_egg_dairy": 1.75,
+        "topping_allium": 0.0,
+        "portion_cumulative": 1.75
+      },
+      "wilson_95ci": {
+        "oiliness_greasy": [
+          0.0,
+          6.31
+        ],
+        "bland_understimulated": [
+          0.0,
+          6.31
+        ],
+        "sweetness_heavy": [
+          0.31,
+          9.29
+        ],
+        "savory_mild_positive": [
+          0.97,
+          11.92
+        ],
+        "spicy_pungent_cue": [
+          1.81,
+          14.37
+        ],
+        "overall_like_fandom": [
+          3.81,
+          18.95
+        ],
+        "overall_dislike": [
+          4.91,
+          21.12
+        ],
+        "topping_kimchi": [
+          0.0,
+          6.31
+        ],
+        "topping_pepper": [
+          0.31,
+          9.29
+        ],
+        "topping_chili_boost": [
+          0.0,
+          6.31
+        ],
+        "topping_egg_dairy": [
+          0.31,
+          9.29
+        ],
+        "topping_allium": [
+          0.0,
+          6.31
+        ],
+        "portion_cumulative": [
+          0.31,
+          9.29
+        ]
+      },
+      "neg_sensory_all_count": 1,
+      "neg_sensory_all_pct": 1.75,
+      "comp_topping_count": 1,
+      "comp_topping_pct": 1.75,
+      "comp_topping_95ci": [
+        0.31,
+        9.29
+      ],
+      "samples": {
+        "savory_mild_positive": [
+          "둘 다 좋은데 난 요즘 진라면.. 원래 끓인 라면은 신라면인데 응급실 갔다가 몸이 확 안 좋아져서 신라면은 무척 부담스러움ㅜ 근데 진라면은 특유의 담백함이 있어서 먹기 편함😊",
+          "신라면은 맵기만 하다가 감칠맛, 짠맛도 없이 맹물맛남"
+        ],
+        "spicy_pungent_cue": [
+          "1학년인데 신라면 매워서 못먹거요ㅠㅠ",
+          "진라면도 신라면도 제발조금 덜맵게출시하지ㅠ 왜자꾸 거기서 더매워지는지",
+          "리뉴얼되고 매워지고 달아져서 ㅈㄴ못먹겠음 신라면 참치액 조합이나 열라면 순두부 조합으로 갈아탐ㅋㅋ ㅅㅂ내원픽 진라면ㅠ"
+        ],
+        "topping_pepper": [
+          "장사하면서 진라면 쓴지 15년이 넘었는데 평창 올림픽 때 호안미로? 그 버전으로 포장지 바뀌었을때 후추맛 세지고 맛이 미묘하게 변해서 오뚜기 문의 하니까 리뉴얼이라고 하던데 저 말고도 많은 분들이 맛이 좀 "
+        ],
+        "overall_dislike": [
+          "리뉴얼되고 신라면블랙으로 갈아탐... 별로야;",
+          "적은 내부에 있다. 맛으로 신라면을 충분히 이길수 있었고 오뚜기 기업의 좋은 이미지와 좋은 광고 모델들의 효과로 국내 최고 라면이 될수 있었는데 갑자기 최악의 라면으로 리뉴얼이 됫는가? 최악의 맛이됫다는건 ",
+          "리뉴얼되고 매워지고 달아져서 ㅈㄴ못먹겠음 신라면 참치액 조합이나 열라면 순두부 조합으로 갈아탐ㅋㅋ ㅅㅂ내원픽 진라면ㅠ"
+        ],
+        "overall_like_fandom": [
+          "적은 내부에 있다. 맛으로 신라면을 충분히 이길수 있었고 오뚜기 기업의 좋은 이미지와 좋은 광고 모델들의 효과로 국내 최고 라면이 될수 있었는데 갑자기 최악의 라면으로 리뉴얼이 됫는가? 최악의 맛이됫다는건 ",
+          "솔직히 요즘 진라면 먹으면서 느낀건데 확실히 맛있어졌고 예전에는 신라면에 걸치는 정도였는데 최근에 진라면은 신라면이랑 다이다이까서 꼬들하게 잘끓이면 진라면이 압승임",
+          "농신라면의 단점 : 맛이 일정해야 하는데 맛있다 맛없다 왔다 갔다함. 농심에 라면 연구하는 연구원들 있는데 원래 맛있는 레시피로 밀고 가야 하는데 자꾸 레시피를 바꿈. 옛 음식 장사하는 장인의 명언. 일정한"
+        ],
+        "sweetness_heavy": [
+          "달아서 못묵겄어 ᆢ 신라면에없는 단맛이 있었어도 맛있었는데 이제 아에 달아서 못 묵어 ᆢ 진라면 떤져부렀다 ᆢ"
+        ],
+        "topping_egg_dairy": [
+          "신라면에 계란 풀어서 휘졌고 미원 반티스푼 넣으면 개꿀맛"
+        ],
+        "portion_cumulative": [
+          "저도 같은 이유로 김밥천국 같은데에서 신라면만 먹다보니 질려서 신라면은 안먹음"
+        ]
+      }
+    }
+  },
+  "head_to_head_jin": {
+    "n": 127,
+    "counts": {
+      "wants_middle_or_mix": 24,
+      "prefers_mild": 11,
+      "prefers_spicy": 14,
+      "spicy_criticized_too_hot_or_sweet": 5,
+      "mild_criticized_bland_or_greasy": 2
+    },
+    "rates_pct": {
+      "wants_middle_or_mix": 18.9,
+      "prefers_mild": 8.66,
+      "prefers_spicy": 11.02,
+      "spicy_criticized_too_hot_or_sweet": 3.94,
+      "mild_criticized_bland_or_greasy": 1.57
+    },
+    "samples": {
+      "wants_middle_or_mix": [
+        "진:진짜 순한맛이다 라:라떼는 참 맛있다 면:면치기가 국룰인 약:약보다 더 맛없는(?) 간:간을 맞추고 매:매운게 더 맛있다 운:운이 좋은 맛:맛이 다른 진라면 약간매운맛 탄생!",
+        "예전에 중간맛없어서 순한맛 매운맛 반박섞어먹었는뎅 대박ㅠㅠ",
+        "매운맛 = 빨간색 순한맛 = 파란색 약간 매운맛 = 빨강 + 파랑 =보라",
+        "이거 진순 진매 두개 섞어서 끓여먹는게 ㄹㅇ 맛도리였는데 그거랑 약간매운맛은 어떤차이인가요!",
+        "색약이라 순한맛 색깔과 약간매운맛 봉지색깔이 똑같은줄 ㅋㅋ"
+      ],
+      "spicy_criticized_too_hot_or_sweet": [
+        "오 나야나!! 진순이는 쫌 밍밍하고 진매는 매워서 그 중간이 딱 필요했따구!!! 먹어봐야징",
+        "전 완벽한 맵찔이여서 매운맛도 매워서 순한맛으루",
+        "진라면 매운맛은 디지게 맵고 진순이는 뭔가 밍밍한데 절충안이 딱 나왔구만유",
+        "전 매운맛은 너무 맵고 순한맛은 너무 순해서 별로였는데 이젠 선택지가 생겨서 좋네요 😊",
+        "진순파:맵찔이(정상) 진매파:맵고수(정상) 진순무시하는 진매파:비정상"
+      ],
+      "mild_criticized_bland_or_greasy": [
+        "진순은맛없고 진매는 매운사람에게 딱인 라면이네요",
+        "먹어봤는데 매운맛보다 맛없고 순한맛보다 맛없음 광고인듯"
+      ]
+    }
+  },
+  "explicit_pairwise_tests": {
+    "oiliness_greasy__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.11657,
+      "odds_ratio": 0.17,
+      "r1_pct": 0.26,
+      "r2_pct": 1.52,
+      "k1": 1,
+      "n1": 382,
+      "k2": 3,
+      "n2": 197
+    },
+    "bland_understimulated__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 0.772,
+      "r1_pct": 0.79,
+      "r2_pct": 1.02,
+      "k1": 3,
+      "n1": 382,
+      "k2": 2,
+      "n2": 197
+    },
+    "sweetness_heavy__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 2e-06,
+      "odds_ratio": 0.034,
+      "r1_pct": 0.26,
+      "r2_pct": 7.11,
+      "k1": 1,
+      "n1": 382,
+      "k2": 14,
+      "n2": 197
+    },
+    "savory_mild_positive__jin_mild_vs_진라면 매운맛": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.002866,
+      "odds_ratio": 4.918,
+      "r1_pct": 7.07,
+      "r2_pct": 1.52,
+      "k1": 27,
+      "n1": 382,
+      "k2": 3,
+      "n2": 197
+    },
+    "overall_like_fandom__jin_mild_vs_진라면 매운맛": {
+      "method": "chi2_yates",
+      "stat": 18.7822,
+      "p_value": 1.5e-05,
+      "odds_ratio": 3.311,
+      "r1_pct": 23.82,
+      "r2_pct": 8.63,
+      "k1": 91,
+      "n1": 382,
+      "k2": 17,
+      "n2": 197
+    },
+    "overall_dislike__jin_mild_vs_진라면 매운맛": {
+      "method": "chi2_yates",
+      "stat": 21.6911,
+      "p_value": 3e-06,
+      "odds_ratio": 0.162,
+      "r1_pct": 2.09,
+      "r2_pct": 11.68,
+      "k1": 8,
+      "n1": 382,
+      "k2": 23,
+      "n2": 197
+    },
+    "comp_top__jin_mild_vs_진라면 매운맛": {
+      "method": "chi2_yates",
+      "stat": 0.0479,
+      "p_value": 0.826757,
+      "odds_ratio": 0.768,
+      "r1_pct": 2.36,
+      "r2_pct": 3.05,
+      "k1": 9,
+      "n1": 382,
+      "k2": 6,
+      "n2": 197
+    },
+    "oiliness_greasy__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.074403,
+      "odds_ratio": 0.154,
+      "r1_pct": 0.26,
+      "r2_pct": 1.68,
+      "k1": 1,
+      "n1": 382,
+      "k2": 4,
+      "n2": 238
+    },
+    "bland_understimulated__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.437377,
+      "odds_ratio": 0.463,
+      "r1_pct": 0.79,
+      "r2_pct": 1.68,
+      "k1": 3,
+      "n1": 382,
+      "k2": 4,
+      "n2": 238
+    },
+    "sweetness_heavy__jin_mild_vs_안성탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 0.622,
+      "r1_pct": 0.26,
+      "r2_pct": 0.42,
+      "k1": 1,
+      "n1": 382,
+      "k2": 1,
+      "n2": 238
+    },
+    "savory_mild_positive__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "stat": 0.1694,
+      "p_value": 0.680612,
+      "odds_ratio": 1.217,
+      "r1_pct": 7.07,
+      "r2_pct": 5.88,
+      "k1": 27,
+      "n1": 382,
+      "k2": 14,
+      "n2": 238
+    },
+    "overall_like_fandom__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "stat": 5.0255,
+      "p_value": 0.024977,
+      "odds_ratio": 1.646,
+      "r1_pct": 23.82,
+      "r2_pct": 15.97,
+      "k1": 91,
+      "n1": 382,
+      "k2": 38,
+      "n2": 238
+    },
+    "overall_dislike__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "stat": 6.1397,
+      "p_value": 0.013218,
+      "odds_ratio": 0.318,
+      "r1_pct": 2.09,
+      "r2_pct": 6.3,
+      "k1": 8,
+      "n1": 382,
+      "k2": 15,
+      "n2": 238
+    },
+    "comp_top__jin_mild_vs_안성탕면": {
+      "method": "chi2_yates",
+      "stat": 7.2141,
+      "p_value": 0.007233,
+      "odds_ratio": 0.314,
+      "r1_pct": 2.36,
+      "r2_pct": 7.14,
+      "k1": 9,
+      "n1": 382,
+      "k2": 17,
+      "n2": 238
+    },
+    "oiliness_greasy__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.47296,
+      "odds_ratio": 0.375,
+      "r1_pct": 0.26,
+      "r2_pct": 0.69,
+      "k1": 1,
+      "n1": 382,
+      "k2": 1,
+      "n2": 144
+    },
+    "bland_understimulated__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.565494,
+      "odds_ratio": 2.665,
+      "r1_pct": 0.79,
+      "r2_pct": 0.0,
+      "k1": 3,
+      "n1": 382,
+      "k2": 0,
+      "n2": 144
+    },
+    "sweetness_heavy__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 1.136,
+      "r1_pct": 0.26,
+      "r2_pct": 0.0,
+      "k1": 1,
+      "n1": 382,
+      "k2": 0,
+      "n2": 144
+    },
+    "savory_mild_positive__jin_mild_vs_사리곰탕면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.000212,
+      "odds_ratio": 22.356,
+      "r1_pct": 7.07,
+      "r2_pct": 0.0,
+      "k1": 27,
+      "n1": 382,
+      "k2": 0,
+      "n2": 144
+    },
+    "overall_like_fandom__jin_mild_vs_사리곰탕면": {
+      "method": "chi2_yates",
+      "stat": 4.7891,
+      "p_value": 0.02864,
+      "odds_ratio": 1.832,
+      "r1_pct": 23.82,
+      "r2_pct": 14.58,
+      "k1": 91,
+      "n1": 382,
+      "k2": 21,
+      "n2": 144
+    },
+    "overall_dislike__jin_mild_vs_사리곰탕면": {
+      "method": "chi2_yates",
+      "stat": 1.9774,
+      "p_value": 0.159662,
+      "odds_ratio": 0.419,
+      "r1_pct": 2.09,
+      "r2_pct": 4.86,
+      "k1": 8,
+      "n1": 382,
+      "k2": 7,
+      "n2": 144
+    },
+    "comp_top__jin_mild_vs_사리곰탕면": {
+      "method": "chi2_yates",
+      "stat": 10.0104,
+      "p_value": 0.001557,
+      "odds_ratio": 0.243,
+      "r1_pct": 2.36,
+      "r2_pct": 9.03,
+      "k1": 9,
+      "n1": 382,
+      "k2": 13,
+      "n2": 144
+    },
+    "oiliness_greasy__jin_mild_vs_신라면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 0.452,
+      "r1_pct": 0.26,
+      "r2_pct": 0.0,
+      "k1": 1,
+      "n1": 382,
+      "k2": 0,
+      "n2": 57
+    },
+    "bland_understimulated__jin_mild_vs_신라면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 1.061,
+      "r1_pct": 0.79,
+      "r2_pct": 0.0,
+      "k1": 3,
+      "n1": 382,
+      "k2": 0,
+      "n2": 57
+    },
+    "sweetness_heavy__jin_mild_vs_신라면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.24308,
+      "odds_ratio": 0.147,
+      "r1_pct": 0.26,
+      "r2_pct": 1.75,
+      "k1": 1,
+      "n1": 382,
+      "k2": 1,
+      "n2": 57
+    },
+    "savory_mild_positive__jin_mild_vs_신라면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 0.404159,
+      "odds_ratio": 2.092,
+      "r1_pct": 7.07,
+      "r2_pct": 3.51,
+      "k1": 27,
+      "n1": 382,
+      "k2": 2,
+      "n2": 57
+    },
+    "overall_like_fandom__jin_mild_vs_신라면": {
+      "method": "chi2_yates",
+      "stat": 5.7239,
+      "p_value": 0.016735,
+      "odds_ratio": 3.252,
+      "r1_pct": 23.82,
+      "r2_pct": 8.77,
+      "k1": 91,
+      "n1": 382,
+      "k2": 5,
+      "n2": 57
+    },
+    "overall_dislike__jin_mild_vs_신라면": {
+      "method": "chi2_yates",
+      "stat": 8.8544,
+      "p_value": 0.002924,
+      "odds_ratio": 0.182,
+      "r1_pct": 2.09,
+      "r2_pct": 10.53,
+      "k1": 8,
+      "n1": 382,
+      "k2": 6,
+      "n2": 57
+    },
+    "comp_top__jin_mild_vs_신라면": {
+      "method": "fisher_exact",
+      "stat": null,
+      "p_value": 1.0,
+      "odds_ratio": 1.351,
+      "r1_pct": 2.36,
+      "r2_pct": 1.75,
+      "k1": 9,
+      "n1": 382,
+      "k2": 1,
+      "n2": 57
+    }
+  }
+}
