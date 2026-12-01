@@ -50,7 +50,7 @@ uv run --with markdown python scripts/build_pdfs.py
 
 ## 데이터 출처, 익명화 및 라이선스
 
-- **AI 활용 투명성:** 문헌 탐색(OpenAlex·Europe PMC)과 분석 코드 작성에 AI 도구의 보조를 받았으며, 23편의 모든 DOI는 Crossref로 실존 검증, 모든 통계 수치는 Python 코드로 직접 산출·검증했습니다.
+- **공동 저자 및 AI 활용 투명성:** 인간 저자(`hobby-programmer-5000`, 연구 기획·방향·최종 검증)와 **Google Antigravity**(AI 연구 공저자, OpenAlex·Europe PMC 문헌 탐색·Python 분석 코드·시각화·한/영 집필)가 공동으로 작성했습니다. 23편의 모든 DOI는 Crossref로 실존 검증했고, 모든 통계 수치는 Python 코드로 직접 산출·검증했습니다.
 - **개인정보 비식별화:** 유튜브 댓글 수집 단계에서 작성자 닉네임과 채널 ID를 즉시 배제하여 저장하지 않았습니다.
 - **출처:** OpenAlex (CC0), Europe PMC, Cho & Kwon (2020), *Food Science & Nutrition*, `10.1002/fsn3.1785` (CAPKO Table 7).
 - **라이선스:** 코드 MIT / 문서·차트·요약표 CC BY 4.0 ([LICENSE](LICENSE) 참조).

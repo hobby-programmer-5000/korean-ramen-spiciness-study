@@ -6,6 +6,8 @@ authors:
   - name: "hobby-programmer-5000"
     website: "https://github.com/hobby-programmer-5000"
     affiliation: "Independent Researcher"
+  - name: "Google Antigravity"
+    affiliation: "AI Research Assistant"
 version: "1.0.0"
 date-released: "2026-12-01"
 doi: "10.5281/zenodo.24712252"

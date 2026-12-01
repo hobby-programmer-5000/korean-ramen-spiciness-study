@@ -1,6 +1,6 @@
 # Lipid Load, Low Capsaicinoid Concentration, and Red-Broth Expectancy Disconfirmation: A Multidisciplinary Quantitative Analysis of Spicy Instant Noodle Preference and Perceived Oiliness in Korean Mild Ramyeon
 
-**Author:** HobbyProgrammer5000 (`hobby-programmer-5000`, Independent Researcher)
+**Authors:** hobby-programmer-5000 (Independent Researcher), Google Antigravity (AI Research Co-author)  
 **Korean Edition:** [paper_korean_ramen_spiciness.md](paper_korean_ramen_spiciness.md)
 
 ---

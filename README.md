@@ -56,7 +56,7 @@ uv run --with markdown python scripts/build_pdfs.py
 
 ## Ethics, Privacy & Transparency
 
-- **AI disclosure:** AI assistants supported literature discovery (OpenAlex, Europe PMC) and script writing; all 23 bibliographic DOIs were verified against Crossref, and all statistics were reproduced directly in Python.
+- **Co-authorship & AI disclosure:** Co-authored by `hobby-programmer-5000` (human author: research question, direction, verification) and **Google Antigravity** (AI research co-author: OpenAlex/Europe PMC literature retrieval, Python pipelines, visualization, bilingual drafting). All 23 bibliographic DOIs were verified against Crossref, and all statistics were reproduced directly in Python.
 - **Privacy:** All YouTube comment author names and channel IDs were discarded during API ingestion. No API keys or personal user paths are stored in this repository.
 - **Data attribution:** Bibliographic data from OpenAlex (CC0) and Europe PMC; HPLC measurements from Cho & Kwon (2020), *Food Science & Nutrition*, `10.1002/fsn3.1785` (CAPKO Table 7).
 - **License:** MIT (code) / CC BY 4.0 (manuscripts, essays, figures, compiled tables). See [LICENSE](LICENSE).
