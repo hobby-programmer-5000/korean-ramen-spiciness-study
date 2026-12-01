@@ -1,6 +1,8 @@
 # Korean Ramyeon Spiciness & Perceived Oiliness Study
 
-[한국어 README](README.ko.md) · [Web Article (KO / EN)](https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24712252.svg)](https://doi.org/10.5281/zenodo.24712252)
+
+[한국어 README](README.ko.md) · [Web Article (KO / EN)](https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/) · [Zenodo Archive (v1.0.0)](https://zenodo.org/records/24712253)
 
 An independent, reproducible multidisciplinary quantitative study examining why eating two packs of low-capsaicin red-broth fried instant noodles (Ottogi Jin Ramen Mild) can feel unexpectedly oily, and contrasting sensory-science mechanisms with empirical consumer discourse across **3,643 anonymized Korean YouTube comments**.
 

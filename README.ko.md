@@ -1,6 +1,8 @@
 # 한국 라면 매운맛 선호와 '진라면 순한맛'의 지각된 느끼함 연구
 
-[English README](README.md) · [웹 아티클 바로 읽기 (한/영)](https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24712252.svg)](https://doi.org/10.5281/zenodo.24712252)
+
+[English README](README.md) · [웹 아티클 바로 읽기 (한/영)](https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/) · [Zenodo 아카이브 (v1.0.0)](https://zenodo.org/records/24712253)
 
 "설렁탕도 잘 먹는데 왜 유독 진라면 순한맛 두 봉지를 먹으면 느끼할까?"라는 의문에서 출발해, 동료 심사 논문 23편, CAPKO 한국 상용식품 HPLC 실측 데이터, 공식 YouTube Data API v3 익명 댓글 **3,643건**을 재현 가능한 Python 파이프라인으로 분석한 독립 연구 저장소입니다.
 

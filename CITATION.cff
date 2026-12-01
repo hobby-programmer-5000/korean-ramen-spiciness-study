@@ -8,6 +8,14 @@ authors:
     affiliation: "Independent Researcher"
 version: "1.0.0"
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.24712252"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24712252"
+    description: "Zenodo concept DOI (always resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24712253"
+    description: "Zenodo archival DOI for v1.0.0"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/hobby-programmer-5000/korean-ramen-spiciness-study"
 url: "https://hobby-programmer-5000.github.io/articles/jin-ramen-mild/"
